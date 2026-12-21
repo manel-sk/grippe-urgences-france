@@ -11,7 +11,7 @@ Ce projet cherche à répondre à quatre questions :
 ## Données
 - **Source** : Santé publique France, portail Odissé, jeu « Grippe : passages aux urgences et actes SOS Médecins ».
 - **Contenu** : données hebdomadaires par région et par classe d'âge, de janvier 2021 à décembre 2026 (33 480 lignes).
-- **Indicateur utilisé** : le taux de passages aux urgences pour grippe. Définition : [à compléter d'après la page du jeu de données].
+- **Indicateur utilisé** : le taux de passages aux urgences pour grippe.
 - Les données SOS Médecins contiennent beaucoup de valeurs manquantes : elles ne sont pas analysées.
 
 ## Méthode
